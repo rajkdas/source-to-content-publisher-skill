@@ -1,0 +1,201 @@
+{
+  "locale": "en-GB",
+  "language_code": "en",
+  "script": "Latin",
+  "iso_parsing": "ISO 639-1 en + ISO 3166-1 GB. Region suffix is required for en; ask once if missing.",
+  "region": "United Kingdom",
+  "formality_default": "informal",
+  "address_form": "Direct second person ('apply today', 'you will'); 'please' is common even in informal copy.",
+  "date_format": "D Month YYYY (7 December 2026); compact DD/MM/YYYY",
+  "month_names": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "currency_format": "£1,600 (symbol before, comma as thousands separator, period as decimal separator). Keep the source currency. Never convert.",
+  "currency_symbols": [
+    "£",
+    "GBP"
+  ],
+  "country_names": {
+    "GB": [
+      "United Kingdom",
+      "UK"
+    ],
+    "IT": [
+      "Italy"
+    ],
+    "FR": [
+      "France"
+    ],
+    "DE": [
+      "Germany"
+    ],
+    "ES": [
+      "Spain"
+    ],
+    "US": [
+      "United States",
+      "USA"
+    ],
+    "IE": [
+      "Ireland"
+    ]
+  },
+  "vocabulary_notes": "British spelling (organise, colour, labour). Use 'CV' not 'resume'. 'Full-time' with hyphen. Keep UK job terms ('annual leave', 'shift pattern') where the source uses them.",
+  "common_job_terms": {
+    "role": "role / position",
+    "company": "company",
+    "location": "location",
+    "contract": "contract type",
+    "schedule": "hours / shift pattern",
+    "salary": "salary",
+    "requirements": "requirements",
+    "responsibilities": "what you'll do",
+    "offer": "what we offer",
+    "apply": "how to apply",
+    "deadline": "apply by",
+    "job_post": "job listing",
+    "not_stated": "not stated in the source"
+  },
+  "employment_type_words": {
+    "FULL_TIME": [
+      "full-time",
+      "full time"
+    ],
+    "PART_TIME": [
+      "part-time",
+      "part time"
+    ],
+    "CONTRACTOR": [
+      "contract",
+      "contractor",
+      "freelance",
+      "self-employed"
+    ],
+    "TEMPORARY": [
+      "temporary",
+      "fixed-term",
+      "temp"
+    ],
+    "INTERN": [
+      "internship",
+      "placement",
+      "intern"
+    ],
+    "VOLUNTEER": [
+      "volunteer"
+    ],
+    "PER_DIEM": [
+      "per diem",
+      "on-call",
+      "zero-hours"
+    ],
+    "OTHER": []
+  },
+  "h1_pattern": "[Role] Job at [Brand] – [City]",
+  "cta_keywords": [
+    "course",
+    "training programme",
+    "certificate"
+  ],
+  "disclosure_default": "This block is provided by this site, is independent of the hiring company, and is not affiliated with it: applying does not require any course.",
+  "endorsement_phrases": [
+    "the company recommends",
+    "required by the company",
+    "mandatory course",
+    "official partner of the company",
+    "in partnership with the company",
+    "endorsed by the employer"
+  ],
+  "live_words": [
+    "live session",
+    "live",
+    "in person coaching",
+    "one-to-one",
+    "1:1",
+    "live webinar"
+  ],
+  "allowed_acronyms": [
+    "CV",
+    "SEO",
+    "FAQ",
+    "AI",
+    "UK"
+  ],
+  "stopwords": [
+    "the",
+    "and",
+    "for",
+    "with",
+    "that",
+    "this",
+    "you",
+    "your",
+    "are",
+    "is",
+    "of",
+    "to",
+    "in",
+    "on",
+    "a",
+    "an",
+    "will",
+    "we",
+    "our",
+    "their",
+    "has",
+    "have",
+    "from",
+    "at",
+    "be",
+    "it",
+    "as",
+    "or",
+    "by",
+    "not",
+    "more"
+  ],
+  "stock_phrases": [
+    "in today's fast-paced world",
+    "look no further",
+    "game-changer",
+    "unlock your potential",
+    "dive into",
+    "elevate your",
+    "take your career to the next level",
+    "in the ever-evolving landscape",
+    "it's important to note that",
+    "whether you're a seasoned",
+    "brilliant opportunity",
+    "fancy a new role"
+  ],
+  "hedge_terms": [
+    "about",
+    "approximately",
+    "around",
+    "at least",
+    "more than",
+    "over",
+    "up to",
+    "from",
+    "between",
+    "until",
+    "by",
+    "part-time",
+    "part time"
+  ],
+  "formality_examples": {
+    "informal": "Apply by 31 January: open the form and mention the reference code.",
+    "formal": "Please submit your application by 31 January through the dedicated form."
+  }
+}

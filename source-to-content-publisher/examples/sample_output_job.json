@@ -1,0 +1,552 @@
+{
+  "runtime": {
+    "mode": "code",
+    "validation_method": "script",
+    "html_source": "script",
+    "notes": [
+      "Freshness rule (spec 5.3): JobPosting required-property list confirmed against the bundled snapshot of Google's JobPosting documentation dated 2026-12-09 (references/jobposting_schema_rules.md, section Snapshot). No web tool was used in this run.",
+      "schema_mode resolved: jobposting (publisher_role=employer; course_cta_config.enabled=false) per spec 3.1 default.",
+      "apply_url received unchanged from the source; tracking parameters untouched.",
+      "Bundled Google snapshot date: 2026-12-09. Re-verify against the live documentation before publishing (docs win over the spec)."
+    ]
+  },
+  "locale_applied": {
+    "target_language": "it",
+    "target_region": "Italy",
+    "formality": "informal",
+    "vocabulary_notes": "Profile it.json applied: 'tempo indeterminato' and 'CCNL Terziario' kept as in the source; informal second person for the apply steps; dates as D month YYYY; currency EUR with dot thousands separator; source currency kept, never converted."
+  },
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "key": "role",
+      "value": "Visual Merchandiser",
+      "source_span": "CERCHIAMO VISUAL MERCHANDISER — MESTRE (VE)",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F2",
+      "key": "company",
+      "value": "MobiliaRossi Retail S.r.l.",
+      "source_span": "MobiliaRossi Retail S.r.l., compagnia di retail arredamento",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F3",
+      "key": "location",
+      "value": "Mestre (VE), centro commerciale Le Barche",
+      "source_span": "il punto vendita di Mestre (VE), all'interno del centro commerciale Le Barche",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F4",
+      "key": "contract",
+      "value": "tempo indeterminato, full time",
+      "source_span": "Contratto: tempo indeterminato, full time.",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F5",
+      "key": "schedule",
+      "value": "40 ore settimanali, su turni con sabato lavorativo",
+      "source_span": "Orario: 40 ore settimanali, su turni con sabato lavorativo.",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F6",
+      "key": "salary",
+      "value": "mensile lorda circa €1.600 – €1.800, in base all'esperienza (CCNL Terziario)",
+      "source_span": "Retribuzione: mensile lorda circa €1.600 – €1.800 in base all'esperienza, come da CCNL Terziario.",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F7",
+      "key": "experience",
+      "value": "almeno 2 anni come visual merchandiser o allestitore in retail",
+      "source_span": "Esperienza di almeno 2 anni come visual merchandiser o allestitore in retail.",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F8",
+      "key": "responsibilities",
+      "value": "curare le esposizioni secondo il layout stagionale; allestire vetrine e punti caldi dell'area arredamento; collaborare con il team di vendita",
+      "source_span": "Cosa farai: Curare l'esposizione dei prodotti... Allestire vetrine e punti caldi... Collaborare con il team di vendita",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F9",
+      "key": "other_requirements",
+      "value": "attitudine al lavoro in team e precisione; disponibilità a lavorare il sabato",
+      "source_span": "Chi cerchiamo: Attitudine al lavoro in team e precisione. Disponibilità a lavorare il sabato.",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F10",
+      "key": "benefits",
+      "value": "sconto sul personale del 20%; formazione interna sugli standard espositivi",
+      "source_span": "Cosa offriamo: Sconto sul personale del 20%. Formazione interna sugli standard espositivi.",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F11",
+      "key": "posted_on",
+      "value": "2026-12-07",
+      "source_span": "Pubblicato il 7 dicembre 2026.",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F12",
+      "key": "closes_on",
+      "value": "2027-01-31",
+      "source_span": "Candidature entro il 31 gennaio 2027.",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F13",
+      "key": "apply_url",
+      "value": "https://careers.mobiliarossi.example/posizioni/visual-merchandiser-mestre",
+      "source_span": "invia il CV tramite il modulo sul nostro sito https://careers.mobiliarossi.example/posizioni/visual-merchandiser-mestre",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F14",
+      "key": "job_id",
+      "value": "VM-MEST-01",
+      "source_span": "(rif. VM-MEST-01)",
+      "status": "stated",
+      "verdict": "supported"
+    },
+    {
+      "id": "F15",
+      "key": "remote",
+      "value": null,
+      "source_span": null,
+      "status": "not_stated",
+      "verdict": null
+    },
+    {
+      "id": "F16",
+      "key": "education_requirements",
+      "value": null,
+      "source_span": null,
+      "status": "not_stated",
+      "verdict": null
+    }
+  ],
+  "warnings": [],
+  "lifecycle": {
+    "status": "active",
+    "expires_on": "2027-01-31",
+    "action_on_expiry": "set validThrough in the past, or unpublish, or remove JobPosting markup"
+  },
+  "seo_metadata": {
+    "meta_title": "Visual Merchandiser a Mestre (VE) – MobiliaRossi",
+    "meta_description": "MobiliaRossi Retail cerca un/a Visual Merchandiser a Mestre (VE): tempo indeterminato, full time. Candidatura online entro il 31 gennaio 2027.",
+    "slug": "offerta-lavoro-visual-merchandiser-mestre",
+    "focus_keyword": "offerta di lavoro visual merchandiser mestre",
+    "secondary_keywords": [
+      "visual merchandiser veneto",
+      "offerte lavoro retail arredamento",
+      "annuncio mobiliarossi mestre"
+    ],
+    "tags": [
+      "offerte di lavoro",
+      "visual merchandiser",
+      "retail arredamento",
+      "mestre",
+      "veneto"
+    ],
+    "canonical_url": null,
+    "og_image_alt": "Copertina dell'annuncio Visual Merchandiser presso MobiliaRossi a Mestre (VE), con testo dell'offerta e logo aziendale"
+  },
+  "structured_data": {
+    "mode": "jobposting",
+    "mode_reason": "publisher_role=employer and course_cta_config.enabled=false; default jobposting per spec 3.1. A user override may change this; the reason is logged here.",
+    "jobposting": {
+      "title_as_received": "CERCHIAMO VISUAL MERCHANDISER — MESTRE (VE)",
+      "description_html": "<p>MobiliaRossi Retail S.r.l. cerca un/a Visual Merchandiser per il punto vendita di Mestre (VE), all'interno del centro commerciale Le Barche.</p><p>Cosa farai:</p><ul><li>Curare l'esposizione dei prodotti secondo il layout stagionale definito dalla direzione commerciale.</li><li>Allestire vetrine e punti caldi dell'area arredamento.</li><li>Collaborare con il team di vendita per mantenere gli standard espositivi.</li></ul><p>Chi cerchiamo:</p><ul><li>Esperienza di almeno 2 anni come visual merchandiser o allestitore in retail.</li><li>Attitudine al lavoro in team e precisione.</li><li>Disponibilità a lavorare il sabato.</li></ul><p>Orario: 40 ore settimanali, su turni con sabato lavorativo.</p><p>Retribuzione: mensile lorda circa €1.600 – €1.800 in base all'esperienza, come da CCNL Terziario.</p><p>L'azienda offre sconto sul personale del 20% e formazione interna sugli standard espositivi.</p><p>Candidature entro il 31 gennaio 2027 tramite il modulo sul sito dell'azienda. Titoli di studio richiesti: non indicati nell'annuncio.</p>",
+      "identifier": {
+        "name": "MobiliaRossi Retail S.r.l.",
+        "value": "VM-MEST-01"
+      },
+      "date_posted": "2026-12-07",
+      "valid_through": "2027-01-31",
+      "employment_type": [
+        "FULL_TIME"
+      ],
+      "hiring_organization": {
+        "name": "MobiliaRossi Retail S.r.l.",
+        "same_as": null,
+        "logo_url": null
+      },
+      "job_location": [
+        {
+          "street_address": null,
+          "locality": "Mestre",
+          "region": "Veneto",
+          "postal_code": null,
+          "country": "IT"
+        }
+      ],
+      "job_location_type": null,
+      "applicant_location_requirements": [],
+      "base_salary": {
+        "currency": "EUR",
+        "min": 1600,
+        "max": 1800,
+        "value": null,
+        "unit": "MONTH"
+      },
+      "direct_apply": true,
+      "education_requirements": null,
+      "experience_months": 24
+    },
+    "article": null
+  },
+  "blog_post": {
+    "h1_title": "Offerta di lavoro Visual Merchandiser presso MobiliaRossi – Mestre (VE)",
+    "tldr_ai_summary": "MobiliaRossi Retail, compagnia di retail arredamento del Nord Est, assume un/a Visual Merchandiser a Mestre (VE), nel centro commerciale Le Barche. Contratto a tempo indeterminato, full time di 40 ore settimanali. Retribuzione mensile lorda indicata: circa €1.600–1.800. La candidatura si invia online, tramite il modulo sul sito dell'azienda, entro il 31 gennaio 2027.",
+    "markdown_body": "# Offerta di lavoro Visual Merchandiser presso MobiliaRossi – Mestre (VE)\n\nMobiliaRossi Retail S.r.l. ha aperto una selezione per il punto vendita di Mestre (VE), all'interno del centro commerciale Le Barche. L'annuncio, pubblicato il 7 dicembre 2026, cerca una figura che curi le esposizioni e le vetrine dell'area arredamento. Qui sotto trovi i dati dichiarati dall'azienda e le istruzioni per candidarti.\n\n**In breve:** MobiliaRossi Retail, compagnia di retail arredamento del Nord Est, assume un/a Visual Merchandiser a Mestre (VE), nel centro commerciale Le Barche. Contratto a tempo indeterminato, full time di 40 ore settimanali. Retribuzione mensile lorda indicata: circa €1.600–1.800. La candidatura si invia online, tramite il modulo sul sito dell'azienda, entro il 31 gennaio 2027.\n\n## Dati chiave\n\n- **Posizione (come nell'annuncio):** CERCHIAMO VISUAL MERCHANDISER — MESTRE (VE)\n- **Azienda:** MobiliaRossi Retail S.r.l.\n- **Sede:** Mestre (VE), centro commerciale Le Barche\n- **Contratto:** tempo indeterminato, full time\n- **Orario:** 40 ore settimanali, su turni con sabato lavorativo\n- **Retribuzione:** mensile lorda circa €1.600 – €1.800, in base all'esperienza (CCNL Terziario)\n- **Esperienza richiesta:** almeno 2 anni nel ruolo\n- **Riferimento annuncio:** VM-MEST-01\n- **Pubblicato il:** 7 dicembre 2026\n- **Candidature entro il:** 31 gennaio 2027\n- **Lavoro da remoto:** non indicato nell'annuncio\n- **Titolo di studio:** non indicato nell'annuncio\n\n## Cosa farai (come da annuncio)\n\n- Curare l'esposizione dei prodotti secondo il layout stagionale definito dalla direzione commerciale.\n- Allestire vetrine e punti caldi dell'area arredamento.\n- Collaborare con il team di vendita per mantenere gli standard espositivi.\n\n## Requisiti richiesti\n\n- Esperienza di almeno 2 anni come visual merchandiser o allestitore in retail.\n- Attitudine al lavoro in team e precisione.\n- Disponibilità a lavorare il sabato.\n\n## Cosa offre l'azienda\n\nL'annuncio indica una retribuzione mensile lorda di circa €1.600 – €1.800 in base all'esperienza, come da CCNL Terziario, oltre allo sconto sul personale del 20% e alla formazione interna sugli standard espositivi. Benefici ulteriori: non indicati nell'annuncio.\n\n## Come candidarsi\n\n1. Prepara il CV aggiornato e una breve presentazione della tua esperienza con esposizioni e vetrine.\n2. Apri il modulo di candidatura sul sito dell'azienda: [Invia la candidatura per Visual Merchandiser a Mestre](https://careers.mobiliarossi.example/posizioni/visual-merchandiser-mestre).\n3. Segnala il riferimento annuncio VM-MEST-01 nel messaggio.\n4. Invia la candidatura entro il 31 gennaio 2027.\n\n*Informazione generale, non presente nell'annuncio:* nel retail arredamento il visual merchandiser traduce il layout commerciale in esposizioni: organizza i punti caldi, aggiorna le vetrine a ogni stagione e tiene coerenti gli spazi di vendita. Il ruolo chiede organizzazione, cura dei dettagli e lavoro di squadra, qualità che questo annuncio richiede esplicitamente.\n\n**Tag:** offerte di lavoro, visual merchandiser, retail arredamento, mestre, veneto",
+    "html_body": "<h1>Offerta di lavoro Visual Merchandiser presso MobiliaRossi – Mestre (VE)</h1>\n<p>MobiliaRossi Retail S.r.l. ha aperto una selezione per il punto vendita di Mestre (VE), all&#x27;interno del centro commerciale Le Barche. L&#x27;annuncio, pubblicato il 7 dicembre 2026, cerca una figura che curi le esposizioni e le vetrine dell&#x27;area arredamento. Qui sotto trovi i dati dichiarati dall&#x27;azienda e le istruzioni per candidarti.</p>\n<p><strong>In breve:</strong> MobiliaRossi Retail, compagnia di retail arredamento del Nord Est, assume un/a Visual Merchandiser a Mestre (VE), nel centro commerciale Le Barche. Contratto a tempo indeterminato, full time di 40 ore settimanali. Retribuzione mensile lorda indicata: circa €1.600–1.800. La candidatura si invia online, tramite il modulo sul sito dell&#x27;azienda, entro il 31 gennaio 2027.</p>\n<h2>Dati chiave</h2>\n<ul>\n<li><strong>Posizione (come nell&#x27;annuncio):</strong> CERCHIAMO VISUAL MERCHANDISER — MESTRE (VE)</li>\n<li><strong>Azienda:</strong> MobiliaRossi Retail S.r.l.</li>\n<li><strong>Sede:</strong> Mestre (VE), centro commerciale Le Barche</li>\n<li><strong>Contratto:</strong> tempo indeterminato, full time</li>\n<li><strong>Orario:</strong> 40 ore settimanali, su turni con sabato lavorativo</li>\n<li><strong>Retribuzione:</strong> mensile lorda circa €1.600 – €1.800, in base all&#x27;esperienza (CCNL Terziario)</li>\n<li><strong>Esperienza richiesta:</strong> almeno 2 anni nel ruolo</li>\n<li><strong>Riferimento annuncio:</strong> VM-MEST-01</li>\n<li><strong>Pubblicato il:</strong> 7 dicembre 2026</li>\n<li><strong>Candidature entro il:</strong> 31 gennaio 2027</li>\n<li><strong>Lavoro da remoto:</strong> non indicato nell&#x27;annuncio</li>\n<li><strong>Titolo di studio:</strong> non indicato nell&#x27;annuncio</li>\n</ul>\n<h2>Cosa farai (come da annuncio)</h2>\n<ul>\n<li>Curare l&#x27;esposizione dei prodotti secondo il layout stagionale definito dalla direzione commerciale.</li>\n<li>Allestire vetrine e punti caldi dell&#x27;area arredamento.</li>\n<li>Collaborare con il team di vendita per mantenere gli standard espositivi.</li>\n</ul>\n<h2>Requisiti richiesti</h2>\n<ul>\n<li>Esperienza di almeno 2 anni come visual merchandiser o allestitore in retail.</li>\n<li>Attitudine al lavoro in team e precisione.</li>\n<li>Disponibilità a lavorare il sabato.</li>\n</ul>\n<h2>Cosa offre l&#x27;azienda</h2>\n<p>L&#x27;annuncio indica una retribuzione mensile lorda di circa €1.600 – €1.800 in base all&#x27;esperienza, come da CCNL Terziario, oltre allo sconto sul personale del 20% e alla formazione interna sugli standard espositivi. Benefici ulteriori: non indicati nell&#x27;annuncio.</p>\n<h2>Come candidarsi</h2>\n<ol>\n<li>Prepara il CV aggiornato e una breve presentazione della tua esperienza con esposizioni e vetrine.</li>\n<li>Apri il modulo di candidatura sul sito dell&#x27;azienda: <a href=\"https://careers.mobiliarossi.example/posizioni/visual-merchandiser-mestre\">Invia la candidatura per Visual Merchandiser a Mestre</a>.</li>\n<li>Segnala il riferimento annuncio VM-MEST-01 nel messaggio.</li>\n<li>Invia la candidatura entro il 31 gennaio 2027.</li>\n</ol>\n<p><em>Informazione generale, non presente nell&#x27;annuncio:</em> nel retail arredamento il visual merchandiser traduce il layout commerciale in esposizioni: organizza i punti caldi, aggiorna le vetrine a ogni stagione e tiene coerenti gli spazi di vendita. Il ruolo chiede organizzazione, cura dei dettagli e lavoro di squadra, qualità che questo annuncio richiede esplicitamente.</p>\n<p><strong>Tag:</strong> offerte di lavoro, visual merchandiser, retail arredamento, mestre, veneto</p>",
+    "alt_texts": [
+      "Copertina dell'annuncio Visual Merchandiser presso MobiliaRossi a Mestre (VE), con testo dell'offerta e logo aziendale",
+      "Pin dell'offerta di lavoro Visual Merchandiser a Mestre con titolo dell'annuncio e pulsante di candidatura"
+    ]
+  },
+  "social_posts": {
+    "linkedin": {
+      "hook": "MobiliaRossi Retail assume un/a Visual Merchandiser a Mestre (VE): tempo indeterminato, full time.",
+      "body": "Cosa dice l'annuncio:\n\n- Contratto a tempo indeterminato, con orario full time di 40 ore settimanali su turni, incluso il sabato.\n- Sede: punto vendita di Mestre (VE), all'interno del centro commerciale Le Barche.\n- Serve esperienza di almeno 2 anni come visual merchandiser o allestitore in retail; servono precisione e attitudine al lavoro in team.\n- Retribuzione mensile lorda dichiarata: circa €1.600–1.800, in base all'esperienza, come da CCNL Terziario.\n- L'azienda offre lo sconto del personale del 20% e la formazione interna sugli standard espositivi.\n\nLe candidature si accettano entro il 31 gennaio 2027 tramite il modulo sul sito dell'azienda: trovate il link nel primo commento.",
+      "first_comment": "Qui il link per candidarti: https://careers.mobiliarossi.example/posizioni/visual-merchandiser-mestre (rif. VM-MEST-01). Le candidature si accettano entro il 31 gennaio 2027.",
+      "cta_line": "",
+      "hashtags": [
+        "offertedilavoro",
+        "visualmerchandiser",
+        "retail",
+        "mestre",
+        "veneto"
+      ]
+    },
+    "facebook": {
+      "hook": "Cerchi lavoro come visual merchandiser nella zona di Venezia?",
+      "body": "MobiliaRossi Retail ha aperto una selezione per il punto vendita di Mestre (VE), nel centro commerciale Le Barche: contratto a tempo indeterminato, full time di 40 ore settimanali su turni. Serve esperienza di almeno 2 anni come visual merchandiser o allestitore in retail. Retribuzione dichiarata: circa €1.600–1.800 al mese. Candidatura online tramite il modulo del sito aziendale entro il 31 gennaio 2027.",
+      "first_comment": "",
+      "cta_line": "Nel post sul blog trovi l'annuncio completo e il link diretto al modulo.",
+      "hashtags": [
+        "lavoro",
+        "mestre"
+      ]
+    },
+    "twitter_x": {
+      "hook": "Visual Merchandiser a Mestre (VE): MobiliaRossi assume.",
+      "body": "Tempo indeterminato, 40 ore settimanali. Serve esperienza di almeno 2 anni. Candidature entro il 31 gennaio 2027: {URL} #lavoro #visualmerchandiser",
+      "cta_line": "",
+      "hashtags": [
+        "lavoro",
+        "visualmerchandiser"
+      ]
+    },
+    "pinterest": {
+      "title": "Visual Merchandiser a Mestre (VE): offerta di lavoro MobiliaRossi",
+      "description": "MobiliaRossi Retail cerca un/a Visual Merchandiser per il punto vendita di Mestre (VE), nel centro commerciale Le Barche. Contratto a tempo indeterminato, full time di 40 ore settimanali su turni. Serve esperienza di almeno 2 anni come visual merchandiser o allestitore in retail. Retribuzione mensile lorda dichiarata: circa €1.600–1.800. Candidatura online entro il 31 gennaio 2027. Nel pin trovi l'annuncio completo e il link al modulo di candidatura sul sito dell'azienda.",
+      "cta_line": "",
+      "hashtags": [
+        "offertedilavoro",
+        "visualmerchandiser",
+        "lavororetail",
+        "mestre",
+        "veneto"
+      ]
+    }
+  },
+  "visual_assets": {
+    "included": false,
+    "blog_featured": null,
+    "facebook_post": null,
+    "pinterest_pin": null
+  },
+  "validation_report": {
+    "method": "script",
+    "script": "validate_output.py",
+    "exit_code": 0,
+    "exact_counts": true,
+    "repair_loops": 0,
+    "checks": [
+      {
+        "name": "schema",
+        "severity": "error",
+        "pass": true,
+        "measured": "ok",
+        "limit": "shape of spec section 4",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "runtime_consistency",
+        "severity": "error",
+        "pass": true,
+        "measured": null,
+        "limit": null,
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "lengths",
+        "severity": "error",
+        "pass": true,
+        "measured": "[{\"field\": \"meta_title\", \"measured\": 48, \"limit\": \"<= 60 (aim <=55)\", \"pass\": true}, {\"field\": \"meta_description\", \"measured\": 142, \"limit\": \"130-155 (aim 138-150)\", \"pass\": true}, {\"field\": \"tldr_words\", \"measured\": 53, \"limit\": \"40-60 (aim 44-56)\", \"pass\": true}, {\"field\": \"linkedin_chars\", \"measured\": 791, \"limit\": \"700-1300 (aim 800-1200)\", \"pass\": true}, {\"field\": \"linkedin_hook_chars\", \"measured\": 98, \"limit\": \"<= 210 (aim key point before the ~140-char mobile fold (aim <=130))\", \"pass\": true}, {\"field\": \"linkedin_first_comment_chars\", \"measured\": 174, \"limit\": \"<= 3000\", \"pass\": true}, {\"field\": \"facebook_chars\", \"measured\": 545, \"limit\": \"300-600 (aim 340-560)\", \"pass\": true}, {\"field\": \"pinterest_title_chars\", \"measured\": 65, \"limit\": \"<= 100 (aim <=90)\", \"pass\": true}, {\"field\": \"pinterest_description_chars\", \"measured\": 476, \"limit\": \"<= 500 (aim <=460)\", \"pass\": true}]",
+        "limit": "meta_title<=60; meta_description 130-155; tldr 40-60 words; LinkedIn 700-1300; Facebook 300-600; Pinterest title<=100, description<=500",
+        "message": null,
+        "details": [
+          {
+            "field": "meta_title",
+            "measured": 48,
+            "limit": "<= 60 (aim <=55)",
+            "pass": true
+          },
+          {
+            "field": "meta_description",
+            "measured": 142,
+            "limit": "130-155 (aim 138-150)",
+            "pass": true
+          },
+          {
+            "field": "tldr_words",
+            "measured": 53,
+            "limit": "40-60 (aim 44-56)",
+            "pass": true
+          },
+          {
+            "field": "linkedin_chars",
+            "measured": 791,
+            "limit": "700-1300 (aim 800-1200)",
+            "pass": true
+          },
+          {
+            "field": "linkedin_hook_chars",
+            "measured": 98,
+            "limit": "<= 210 (aim key point before the ~140-char mobile fold (aim <=130))",
+            "pass": true
+          },
+          {
+            "field": "linkedin_first_comment_chars",
+            "measured": 174,
+            "limit": "<= 3000",
+            "pass": true
+          },
+          {
+            "field": "facebook_chars",
+            "measured": 545,
+            "limit": "300-600 (aim 340-560)",
+            "pass": true
+          },
+          {
+            "field": "pinterest_title_chars",
+            "measured": 65,
+            "limit": "<= 100 (aim <=90)",
+            "pass": true
+          },
+          {
+            "field": "pinterest_description_chars",
+            "measured": 476,
+            "limit": "<= 500 (aim <=460)",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "name": "x_length",
+        "severity": "error",
+        "pass": true,
+        "measured": 220,
+        "limit": "<=280 weighted",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "hashtags",
+        "severity": "warning",
+        "pass": true,
+        "measured": "[{\"platform\": \"linkedin\", \"measured\": 5, \"limit\": \"3-5\", \"pass\": true}, {\"platform\": \"facebook\", \"measured\": 2, \"limit\": \"2-4\", \"pass\": true}, {\"platform\": \"twitter_x\", \"measured\": 2, \"limit\": \"1-2\", \"pass\": true}, {\"platform\": \"pinterest\", \"measured\": 5, \"limit\": \"2-5\", \"pass\": true}]",
+        "limit": "defaults tagged [vendor]; sources disagree - not a platform rule",
+        "message": null,
+        "details": [
+          {
+            "platform": "linkedin",
+            "measured": 5,
+            "limit": "3-5",
+            "pass": true
+          },
+          {
+            "platform": "facebook",
+            "measured": 2,
+            "limit": "2-4",
+            "pass": true
+          },
+          {
+            "platform": "twitter_x",
+            "measured": 2,
+            "limit": "1-2",
+            "pass": true
+          },
+          {
+            "platform": "pinterest",
+            "measured": 5,
+            "limit": "2-5",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "name": "numbers_dates",
+        "severity": "error",
+        "pass": true,
+        "measured": "44 numeric tokens checked",
+        "limit": "every currency amount, percentage and date appears in the source or is derived from today",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "hedge_preservation",
+        "severity": "error",
+        "pass": true,
+        "measured": "4 hedges verified: almeno, circa, entro, entro il",
+        "limit": "every quantifier/range hedge in source salary, deadline, contract, schedule and experience statements survives in the blog body and in each social post that states the same fact (enforced on facts carrying numbers/dates)",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "salary_remote",
+        "severity": "error",
+        "pass": true,
+        "measured": "role=employer; markup_salary=True; remote_100_in_source=False",
+        "limit": "baseSalary only if employer-stated and visible; editorial_third_party + CTA forbids it; TELECOMMUTE only for stated 100% remote",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "markup_parity",
+        "severity": "error",
+        "pass": true,
+        "measured": "structured_data values vs visible markdown body",
+        "limit": "every structured_data value must also appear in the visible blog text (Google)",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "required_fields",
+        "severity": "error",
+        "pass": true,
+        "measured": null,
+        "limit": "jobposting: title, description_html, date_posted, hiring_organization, job_location[].country or remote fields",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "description_completeness",
+        "severity": "warning",
+        "pass": true,
+        "measured": "missing sections: none",
+        "limit": "Google 'Incomplete content' policy - never invent the missing part",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "description_tags",
+        "severity": "error",
+        "pass": true,
+        "measured": null,
+        "limit": null,
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "employment_enum",
+        "severity": "error",
+        "pass": true,
+        "measured": null,
+        "limit": null,
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "expiry",
+        "severity": "error",
+        "pass": true,
+        "measured": null,
+        "limit": null,
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "apply_link",
+        "severity": "error",
+        "pass": true,
+        "measured": null,
+        "limit": null,
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "language_lock",
+        "severity": "error",
+        "pass": true,
+        "measured": "script_ratio=1.00; stopword_rate=0.224; best_other=es:0.039",
+        "limit": "script ratio >= 0.70 and target-locale stopword sample wins",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "evidence_tiers",
+        "severity": "warning",
+        "pass": true,
+        "measured": "none",
+        "limit": "reach/engagement multipliers must never appear in output copy (they are [vendor]/[crowd] heuristics for the owner only)",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "stock_phrases",
+        "severity": "warning",
+        "pass": true,
+        "measured": "none",
+        "limit": "per-language stock-phrase list for it (data/locale_profiles)",
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "placeholders",
+        "severity": "error",
+        "pass": true,
+        "measured": null,
+        "limit": null,
+        "message": null,
+        "details": []
+      },
+      {
+        "name": "ledger_verdicts",
+        "severity": "error",
+        "pass": true,
+        "measured": null,
+        "limit": null,
+        "message": null,
+        "details": []
+      }
+    ],
+    "failed_checks": [],
+    "rich_results_test": "Validate the JSON-LD in Google's Rich Results Test before publishing. Google recommends the Indexing API for job URLs; this skill never calls any publish or indexing API."
+  }
+}

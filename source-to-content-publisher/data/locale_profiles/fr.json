@@ -1,0 +1,204 @@
+{
+  "locale": "fr",
+  "language_code": "fr",
+  "script": "Latin",
+  "iso_parsing": "ISO 639-1 fr; optional ISO 3166-1 region (e.g. fr-FR). Default region: France.",
+  "region": "France",
+  "formality_default": "formal",
+  "address_form": "Vouvoiement ('vous', 'postulez') unless the brand voice file explicitly asks for 'tu'.",
+  "date_format": "D mois YYYY (7 décembre 2026); compact DD/MM/YYYY",
+  "month_names": [
+    "janvier",
+    "février",
+    "mars",
+    "avril",
+    "mai",
+    "juin",
+    "juillet",
+    "août",
+    "septembre",
+    "octobre",
+    "novembre",
+    "décembre"
+  ],
+  "currency_format": "1 600 € (symbol after, space or narrow space as thousands separator, comma as decimal separator). Keep the source currency. Never convert.",
+  "currency_symbols": [
+    "€",
+    "EUR"
+  ],
+  "country_names": {
+    "FR": [
+      "France"
+    ],
+    "IT": [
+      "Italie",
+      "Italy"
+    ],
+    "DE": [
+      "Allemagne",
+      "Germany"
+    ],
+    "ES": [
+      "Espagne",
+      "Spain"
+    ],
+    "BE": [
+      "Belgique",
+      "Belgium"
+    ],
+    "CH": [
+      "Suisse",
+      "Switzerland"
+    ],
+    "GB": [
+      "Royaume-Uni",
+      "United Kingdom"
+    ]
+  },
+  "vocabulary_notes": "Use 'CDI' (contrat à durée indéterminée), 'CDD', 'temps plein', 'salaire brut'. Keep the source job title even when a French synonym exists. Space before double punctuation (: ; ! ?).",
+  "common_job_terms": {
+    "role": "poste",
+    "company": "entreprise",
+    "location": "lieu",
+    "contract": "type de contrat",
+    "schedule": "horaires",
+    "salary": "rémunération",
+    "requirements": "profil recherché",
+    "responsibilities": "vos missions",
+    "offer": "ce que nous offrons",
+    "apply": "comment postuler",
+    "deadline": "candidatures jusqu'au",
+    "job_post": "offre d'emploi",
+    "not_stated": "non indiqué dans l'annonce"
+  },
+  "employment_type_words": {
+    "FULL_TIME": [
+      "temps plein",
+      "temps-plein",
+      "cdi",
+      "full-time"
+    ],
+    "PART_TIME": [
+      "temps partiel",
+      "mi-temps"
+    ],
+    "CONTRACTOR": [
+      "freelance",
+      "indépendant",
+      "prestataire"
+    ],
+    "TEMPORARY": [
+      "cdd",
+      "durée déterminée",
+      "intérim"
+    ],
+    "INTERN": [
+      "stage",
+      "stagiaire"
+    ],
+    "VOLUNTEER": [
+      "bénévolat",
+      "volontariat"
+    ],
+    "PER_DIEM": [
+      "à l'appel",
+      "extras",
+      "journalier"
+    ],
+    "OTHER": []
+  },
+  "h1_pattern": "Offre d'emploi [Role] chez [Brand] – [City]",
+  "cta_keywords": [
+    "formation",
+    "cours",
+    "certification"
+  ],
+  "disclosure_default": "Ce bloc est proposé par ce site, indépendant de l'entreprise qui recrute et sans affiliation avec elle : postuler ne requiert aucune formation payante.",
+  "endorsement_phrases": [
+    "l'entreprise recommande",
+    "exigé par l'entreprise",
+    "formation obligatoire",
+    "partenaire officiel de l'entreprise",
+    "en partenariat avec l'entreprise",
+    "validée par l'employeur"
+  ],
+  "live_words": [
+    "en direct",
+    "session en direct",
+    "en présentiel",
+    "individuel",
+    "duo",
+    "1:1",
+    "webinaire en direct",
+    "live"
+  ],
+  "allowed_acronyms": [
+    "CV",
+    "CDI",
+    "CDD",
+    "SEO",
+    "FAQ",
+    "IA"
+  ],
+  "stopwords": [
+    "le",
+    "la",
+    "les",
+    "un",
+    "une",
+    "des",
+    "du",
+    "de",
+    "et",
+    "est",
+    "dans",
+    "pour",
+    "avec",
+    "sur",
+    "vous",
+    "nous",
+    "qui",
+    "que",
+    "au",
+    "aux",
+    "ce",
+    "cette",
+    "plus",
+    "sont",
+    "être",
+    "votre",
+    "notre",
+    "chez",
+    "par",
+    "en",
+    "pas",
+    "aujourd"
+  ],
+  "stock_phrases": [
+    "dans un monde en constante évolution",
+    "ne cherchez plus",
+    "opportunité à ne pas manquer",
+    "saisissez votre chance",
+    "faisons décoller votre carrière",
+    "un environnement dynamique et stimulant",
+    "il est important de noter que",
+    "que vous soyez débutant ou expérimenté",
+    "plongeons dans",
+    "donnons un coup de boost"
+  ],
+  "hedge_terms": [
+    "environ",
+    "au moins",
+    "jusqu'à",
+    "jusqu'au",
+    "à partir de",
+    "plus de",
+    "maximum",
+    "entre",
+    "temps partiel"
+  ],
+  "formality_examples": {
+    "informal": "Postule avant le 31 janvier : ouvre le formulaire et indique le référence.",
+    "formal": "Merci d'envoyer votre candidature jusqu'au 31 janvier via le formulaire dédié."
+  }
+}

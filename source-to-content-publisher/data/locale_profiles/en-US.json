@@ -1,0 +1,201 @@
+{
+  "locale": "en-US",
+  "language_code": "en",
+  "script": "Latin",
+  "iso_parsing": "ISO 639-1 en + ISO 3166-1 US. Region suffix is required for en; ask once if missing.",
+  "region": "United States",
+  "formality_default": "informal",
+  "address_form": "Direct second person ('apply today', 'you will'). No honorifics.",
+  "date_format": "Month D, YYYY (December 7, 2026); compact MM/DD/YYYY",
+  "month_names": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "currency_format": "$1,600 (symbol before, comma as thousands separator, period as decimal separator). Keep the source currency. Never convert.",
+  "currency_symbols": [
+    "$",
+    "USD"
+  ],
+  "country_names": {
+    "US": [
+      "United States",
+      "USA"
+    ],
+    "IT": [
+      "Italy"
+    ],
+    "FR": [
+      "France"
+    ],
+    "DE": [
+      "Germany"
+    ],
+    "ES": [
+      "Spain"
+    ],
+    "GB": [
+      "United Kingdom",
+      "UK"
+    ],
+    "CA": [
+      "Canada"
+    ]
+  },
+  "vocabulary_notes": "US spelling (organize, color, labor). Use 'full-time' with hyphen. 'Resume' not 'CV' when the source is US-based; keep whatever the source uses in quotes.",
+  "common_job_terms": {
+    "role": "role / position",
+    "company": "company",
+    "location": "location",
+    "contract": "contract type",
+    "schedule": "schedule",
+    "salary": "pay / salary",
+    "requirements": "requirements",
+    "responsibilities": "what you'll do",
+    "offer": "what we offer",
+    "apply": "how to apply",
+    "deadline": "apply by",
+    "job_post": "job posting",
+    "not_stated": "not stated in the source"
+  },
+  "employment_type_words": {
+    "FULL_TIME": [
+      "full-time",
+      "full time"
+    ],
+    "PART_TIME": [
+      "part-time",
+      "part time"
+    ],
+    "CONTRACTOR": [
+      "contract",
+      "contractor",
+      "1099",
+      "freelance"
+    ],
+    "TEMPORARY": [
+      "temporary",
+      "temp"
+    ],
+    "INTERN": [
+      "internship",
+      "intern"
+    ],
+    "VOLUNTEER": [
+      "volunteer"
+    ],
+    "PER_DIEM": [
+      "per diem",
+      "on-call",
+      "on call"
+    ],
+    "OTHER": []
+  },
+  "h1_pattern": "[Role] Job at [Brand] – [City]",
+  "cta_keywords": [
+    "course",
+    "training program",
+    "certificate"
+  ],
+  "disclosure_default": "This block is provided by this site, is independent of the hiring company, and is not affiliated with it: applying does not require any course.",
+  "endorsement_phrases": [
+    "the company recommends",
+    "required by the company",
+    "mandatory course",
+    "official partner of the company",
+    "in partnership with the company",
+    "endorsed by the employer"
+  ],
+  "live_words": [
+    "live session",
+    "live",
+    "in person coaching",
+    "one-on-one",
+    "one-to-one",
+    "1:1",
+    "live webinar"
+  ],
+  "allowed_acronyms": [
+    "CV",
+    "SEO",
+    "FAQ",
+    "AI",
+    "USA",
+    "NYC"
+  ],
+  "stopwords": [
+    "the",
+    "and",
+    "for",
+    "with",
+    "that",
+    "this",
+    "you",
+    "your",
+    "are",
+    "is",
+    "of",
+    "to",
+    "in",
+    "on",
+    "a",
+    "an",
+    "will",
+    "we",
+    "our",
+    "their",
+    "has",
+    "have",
+    "from",
+    "at",
+    "be",
+    "it",
+    "as",
+    "or",
+    "by",
+    "not",
+    "more"
+  ],
+  "stock_phrases": [
+    "in today's fast-paced world",
+    "look no further",
+    "game-changer",
+    "unlock your potential",
+    "dive into",
+    "elevate your",
+    "take your career to the next level",
+    "in the ever-evolving landscape",
+    "it's important to note that",
+    "whether you're a seasoned",
+    "the secret sauce",
+    "at the end of the day"
+  ],
+  "hedge_terms": [
+    "about",
+    "approximately",
+    "around",
+    "at least",
+    "more than",
+    "over",
+    "up to",
+    "from",
+    "between",
+    "until",
+    "by",
+    "part-time",
+    "part time"
+  ],
+  "formality_examples": {
+    "informal": "Apply by January 31: open the form and mention the reference code.",
+    "formal": "Please submit your application by January 31 through the dedicated form."
+  }
+}

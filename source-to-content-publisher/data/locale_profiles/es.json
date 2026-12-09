@@ -1,0 +1,205 @@
+{
+  "locale": "es",
+  "language_code": "es",
+  "script": "Latin",
+  "iso_parsing": "ISO 639-1 es; optional ISO 3166-1 region (e.g. es-ES, es-MX). For ambiguous 'es', require a region or ask once.",
+  "region": "Spain",
+  "formality_default": "informal",
+  "address_form": "'Tú' in consumer media ('postúlate'); 'usted' only when the brand voice file asks for it.",
+  "date_format": "D de mes de YYYY (7 de diciembre de 2026); compact DD/MM/YYYY",
+  "month_names": [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre"
+  ],
+  "currency_format": "1.600 € (symbol after, period as thousands separator, comma as decimal separator). Keep the source currency. Never convert.",
+  "currency_symbols": [
+    "€",
+    "EUR",
+    "$"
+  ],
+  "country_names": {
+    "ES": [
+      "España",
+      "Spain"
+    ],
+    "IT": [
+      "Italia",
+      "Italy"
+    ],
+    "FR": [
+      "Francia",
+      "France"
+    ],
+    "DE": [
+      "Alemania",
+      "Germany"
+    ],
+    "MX": [
+      "México",
+      "Mexico"
+    ],
+    "AR": [
+      "Argentina"
+    ],
+    "GB": [
+      "Reino Unido",
+      "United Kingdom"
+    ]
+  },
+  "vocabulary_notes": "Use 'contrato indefinido', 'jornada completa', 'salario bruto'. Keep the source job title even when a local synonym exists. Opening question mark ¿ when a sentence opens as a question.",
+  "common_job_terms": {
+    "role": "puesto",
+    "company": "empresa",
+    "location": "lugar",
+    "contract": "tipo de contrato",
+    "schedule": "jornada",
+    "salary": "salario",
+    "requirements": "requisitos",
+    "responsibilities": "qué harás",
+    "offer": "qué ofrecemos",
+    "apply": "cómo inscribirse",
+    "deadline": "inscripciones hasta el",
+    "job_post": "oferta de empleo",
+    "not_stated": "no indicado en la oferta"
+  },
+  "employment_type_words": {
+    "FULL_TIME": [
+      "jornada completa",
+      "full-time",
+      "tiempo completo",
+      "indefinido"
+    ],
+    "PART_TIME": [
+      "media jornada",
+      "jornada parcial",
+      "tiempo parcial"
+    ],
+    "CONTRACTOR": [
+      "freelance",
+      "autónomo",
+      "por cuenta propia"
+    ],
+    "TEMPORARY": [
+      "temporal",
+      "duración determinada",
+      "eventual"
+    ],
+    "INTERN": [
+      "prácticas",
+      "becario",
+      "beca"
+    ],
+    "VOLUNTEER": [
+      "voluntariado"
+    ],
+    "PER_DIEM": [
+      "por horas",
+      "a turno",
+      "eventuales"
+    ],
+    "OTHER": []
+  },
+  "h1_pattern": "Oferta de empleo de [Role] en [Brand] – [City]",
+  "cta_keywords": [
+    "curso",
+    "formación",
+    "certificación"
+  ],
+  "disclosure_default": "Este bloque es responsabilidad de este sitio, es independiente de la empresa que contrata y no está afiliado a ella: inscribirse no requiere ningún curso.",
+  "endorsement_phrases": [
+    "la empresa recomienda",
+    "requerido por la empresa",
+    "curso obligatorio",
+    "partner oficial de la empresa",
+    "en colaboración con la empresa",
+    "avalado por la empresa"
+  ],
+  "live_words": [
+    "en directo",
+    "en vivo",
+    "sesión en vivo",
+    "presencial",
+    "individual",
+    "1:1",
+    "webinario en directo",
+    "live"
+  ],
+  "allowed_acronyms": [
+    "CV",
+    "SEO",
+    "FAQ",
+    "RRHH",
+    "IA"
+  ],
+  "stopwords": [
+    "de",
+    "el",
+    "la",
+    "los",
+    "las",
+    "un",
+    "una",
+    "y",
+    "para",
+    "con",
+    "que",
+    "del",
+    "por",
+    "en",
+    "al",
+    "como",
+    "donde",
+    "son",
+    "se",
+    "no",
+    "también",
+    "más",
+    "aquí",
+    "han",
+    "ser",
+    "este",
+    "esta",
+    "tu",
+    "su",
+    "sobre",
+    "hasta"
+  ],
+  "stock_phrases": [
+    "en un mundo en constante evolución",
+    "no busques más",
+    "oportunidad imperdible",
+    "no pierdas la oportunidad",
+    "haz despegar tu carrera",
+    "un ambiente dinámico y estimulante",
+    "es importante destacar que",
+    "ya seas principiante o experto",
+    "sumérgete en",
+    "dale un impulso a"
+  ],
+  "hedge_terms": [
+    "alrededor de",
+    "aproximadamente",
+    "al menos",
+    "hasta",
+    "a partir de",
+    "más de",
+    "máximo",
+    "entre",
+    "media jornada",
+    "jornada parcial"
+  ],
+  "formality_examples": {
+    "informal": "Inscríbete antes del 31 de enero: abre el formulario e indica la referencia.",
+    "formal": "Se ruega enviar la candidatura hasta el 31 de enero a través del formulario dedicado."
+  }
+}

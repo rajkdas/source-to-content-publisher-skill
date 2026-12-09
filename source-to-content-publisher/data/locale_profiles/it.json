@@ -1,0 +1,203 @@
+{
+  "locale": "it",
+  "language_code": "it",
+  "script": "Latin",
+  "iso_parsing": "ISO 639-1 it; optional ISO 3166-1 region (e.g. it-IT). Default region: Italy.",
+  "region": "Italy",
+  "formality_default": "informal",
+  "address_form": "Second person plural or impersonal ('candidati', 'è possibile candidarsi'); formal 'Lei' only when the brand voice file asks for it.",
+  "date_format": "D month YYYY (7 dicembre 2026); compact DD/MM/YYYY",
+  "month_names": [
+    "gennaio",
+    "febbraio",
+    "marzo",
+    "aprile",
+    "maggio",
+    "giugno",
+    "luglio",
+    "agosto",
+    "settembre",
+    "ottobre",
+    "novembre",
+    "dicembre"
+  ],
+  "currency_format": "€1.600 (symbol before, dot as thousands separator, comma as decimal separator). Keep the source currency. Never convert.",
+  "currency_symbols": [
+    "€"
+  ],
+  "country_names": {
+    "IT": [
+      "Italia",
+      "Italy"
+    ],
+    "FR": [
+      "Francia",
+      "France"
+    ],
+    "DE": [
+      "Germania",
+      "Germany"
+    ],
+    "ES": [
+      "Spagna",
+      "Spain"
+    ],
+    "CH": [
+      "Svizzera",
+      "Switzerland"
+    ]
+  },
+  "vocabulary_notes": "Use 'tempo indeterminato/determinato', 'CCNL' for national collective agreements, 'full time / part time' as in common Italian job-board usage. Keep the source job title even when a different local synonym exists.",
+  "common_job_terms": {
+    "role": "posizione / ruolo",
+    "company": "azienda",
+    "location": "sede",
+    "contract": "contratto",
+    "schedule": "orario",
+    "salary": "retribuzione",
+    "requirements": "requisiti",
+    "responsibilities": "cosa farai / attivita",
+    "offer": "cosa offriamo",
+    "apply": "come candidarsi",
+    "deadline": "candidature entro il",
+    "job_post": "offerta di lavoro",
+    "not_stated": "non indicato nell'annuncio"
+  },
+  "employment_type_words": {
+    "FULL_TIME": [
+      "tempo pieno",
+      "full time",
+      "full-time"
+    ],
+    "PART_TIME": [
+      "tempo parziale",
+      "part time",
+      "part-time"
+    ],
+    "CONTRACTOR": [
+      "contratto di progetto",
+      "libero professionista",
+      "p.iva",
+      "collaborazione"
+    ],
+    "TEMPORARY": [
+      "tempo determinato",
+      "contratto a termine"
+    ],
+    "INTERN": [
+      "stage",
+      "tirocinio",
+      " tirocini"
+    ],
+    "VOLUNTEER": [
+      "volontariato"
+    ],
+    "PER_DIEM": [
+      "a chiamata",
+      "giornaliero",
+      "interinali"
+    ],
+    "OTHER": []
+  },
+  "h1_pattern": "Offerta di lavoro [Role] presso [Brand] – [City]",
+  "cta_keywords": [
+    "corso",
+    "formazione",
+    "percorsi di studio"
+  ],
+  "disclosure_default": "Questo blocco è a cura del sito, è indipendente dall'azienda che assume e non è affiliato a essa: candidarsi non richiede alcun corso.",
+  "endorsement_phrases": [
+    "l'azienda consiglia",
+    "l'azienda richiede",
+    "corso obbligatorio",
+    "partner ufficiale dell'azienda",
+    "in collaborazione con l'azienda",
+    "selezionato dall'azienda"
+  ],
+  "live_words": [
+    "in diretta",
+    "dal vivo",
+    "sessione dal vivo",
+    "lezione dal vivo",
+    "one-to-one",
+    "1:1",
+    "webinar in diretta",
+    "live"
+  ],
+  "allowed_acronyms": [
+    "CV",
+    "CCNL",
+    "SEO",
+    "FAQ",
+    "P.IVA",
+    "RIL"
+  ],
+  "stopwords": [
+    "di",
+    "il",
+    "la",
+    "le",
+    "gli",
+    "un",
+    "una",
+    "e",
+    "per",
+    "con",
+    "che",
+    "del",
+    "della",
+    "dei",
+    "delle",
+    "al",
+    "allo",
+    "ai",
+    "alla",
+    "nel",
+    "nella",
+    "sul",
+    "sulla",
+    "come",
+    "dove",
+    "sono",
+    "si",
+    "non",
+    "anche",
+    "più",
+    "qui",
+    "hanno",
+    "essere",
+    "questo",
+    "questa"
+  ],
+  "stock_phrases": [
+    "in un mondo in continua evoluzione",
+    "non cercare oltre",
+    "opportunità imperdibile",
+    "non perdere l'occasione",
+    "realizza il tuo sogno",
+    "la tua carriera decolla",
+    "un ambiente dinamico e stimolante",
+    "mandami una nota con",
+    "ti stai interrogando su",
+    "immergersi nel",
+    "vale la pena approfondire"
+  ],
+  "hedge_terms": [
+    "circa",
+    "almeno",
+    "fino a",
+    "entro il",
+    "entro",
+    "oltre",
+    "massimo",
+    "a partire da",
+    "più di",
+    "part time",
+    "part-time",
+    "tempo parziale"
+  ],
+  "formality_examples": {
+    "informal": "Candidati entro il 31 gennaio: apri il modulo e segnalaci il riferimento.",
+    "formal": "Si prega di inviare la candidatura entro il 31 gennaio tramite il modulo dedicato."
+  }
+}

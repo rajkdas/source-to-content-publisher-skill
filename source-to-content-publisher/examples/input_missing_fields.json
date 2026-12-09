@@ -1,0 +1,12 @@
+{
+  "source_type": "job",
+  "raw_source": "ASSUMIAMO ADDETTO/A VENDITA — PADOVA\n\nMarchiHome S.r.l. cerca un/a addetto/a vendita per il negozio di Padova, via Queirolo 12.\n\nContratto: tempo determinato di 6 mesi, part time.\nOrario: turni su sabato e domenica.\n\nCosa farai:\n- Accogliere e consigliare i clienti.\n- Gestire il bancone e gli ordini online (click and collect).\n\nChi cerchiamo:\n- Attitudine al lavoro in team.\n- Buona conoscenza dell'italiano scritto e parlato.\n\nPubblicato il 1 dicembre 2026.\nCome candidarsi: invia il CV a selezione@marchihome.example citando il riferimento ADD-PD-77.",
+  "source_url": "https://www.marchihome.example/lavora-con-noi/addetto-vendita-padova",
+  "target_language": "it",
+  "publisher_role": "employer",
+  "approval_mode": "draft_only",
+  "today": "2026-12-09",
+  "deliverables": ["blog", "schema", "social"],
+  "generate_images": false,
+  "outline_only": false
+}

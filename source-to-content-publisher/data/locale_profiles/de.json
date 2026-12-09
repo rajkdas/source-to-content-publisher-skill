@@ -1,0 +1,204 @@
+{
+  "locale": "de",
+  "language_code": "de",
+  "script": "Latin",
+  "iso_parsing": "ISO 639-1 de; optional ISO 3166-1 region (de-DE, de-AT, de-CH). For 'de' default region: Germany; ask once when the source suggests Austria or Switzerland.",
+  "region": "Germany",
+  "formality_default": "formal",
+  "address_form": "'Sie' unless the brand voice file explicitly asks for 'du'. Job-board convention: 'Bewerben Sie sich'.",
+  "date_format": "D. Monat YYYY (7. Dezember 2026); compact DD.MM.YYYY",
+  "month_names": [
+    "Januar",
+    "Februar",
+    "März",
+    "April",
+    "Mai",
+    "Juni",
+    "Juli",
+    "August",
+    "September",
+    "Oktober",
+    "November",
+    "Dezember"
+  ],
+  "currency_format": "1.600 € (symbol after, period as thousands separator, comma as decimal separator). Keep the source currency. Never convert.",
+  "currency_symbols": [
+    "€",
+    "EUR",
+    "CHF"
+  ],
+  "country_names": {
+    "DE": [
+      "Deutschland",
+      "Germany"
+    ],
+    "IT": [
+      "Italien",
+      "Italy"
+    ],
+    "FR": [
+      "Frankreich",
+      "France"
+    ],
+    "ES": [
+      "Spanien",
+      "Spain"
+    ],
+    "AT": [
+      "Österreich",
+      "Austria"
+    ],
+    "CH": [
+      "Schweiz",
+      "Switzerland"
+    ],
+    "GB": [
+      "Großbritannien",
+      "United Kingdom"
+    ]
+  },
+  "vocabulary_notes": "Use 'unbefristet' (permanent), 'Vollzeit', 'Bruttomonatsgehalt', 'Tarifvertrag'. Keep the source job title even when a German synonym exists. Capitalise all nouns.ß after long vowels.",
+  "common_job_terms": {
+    "role": "Position",
+    "company": "Unternehmen",
+    "location": "Standort",
+    "contract": "Vertragsart",
+    "schedule": "Arbeitszeit",
+    "salary": "Gehalt",
+    "requirements": "Anforderungen",
+    "responsibilities": "Ihre Aufgaben",
+    "offer": "Wir bieten",
+    "apply": "So bewerben Sie sich",
+    "deadline": "Bewerbungsfrist",
+    "job_post": "Stellenanzeige",
+    "not_stated": "in der Anzeige nicht angegeben"
+  },
+  "employment_type_words": {
+    "FULL_TIME": [
+      "Vollzeit",
+      "unbefristet",
+      "full-time"
+    ],
+    "PART_TIME": [
+      "Teilzeit",
+      "halbtags"
+    ],
+    "CONTRACTOR": [
+      "freelance",
+      "selbstständig",
+      "Werkvertrag"
+    ],
+    "TEMPORARY": [
+      "befristet",
+      "Zeitarbeit"
+    ],
+    "INTERN": [
+      "Praktikum",
+      "Praktikant"
+    ],
+    "VOLUNTEER": [
+      "Ehrenamt",
+      "Freiwilligendienst"
+    ],
+    "PER_DIEM": [
+      "auf Abruf",
+      "Minijob",
+      "Stundenweise"
+    ],
+    "OTHER": []
+  },
+  "h1_pattern": "Stellenanzeige: [Role] bei [Brand] – [City]",
+  "cta_keywords": [
+    "Kurs",
+    "Weiterbildung",
+    "Zertifizierung"
+  ],
+  "disclosure_default": "Dieser Block kommt von dieser Website, ist unabhängig vom Arbeitgeber und nicht mit ihm verbunden: Die Bewerbung erfordert keinen Kurs.",
+  "endorsement_phrases": [
+    "das Unternehmen empfiehlt",
+    "vom Unternehmen verlangt",
+    "Pflichtkurs",
+    "offizieller Partner des Unternehmens",
+    "in Zusammenarbeit mit dem Unternehmen",
+    "vom Arbeitgeber geprüft"
+  ],
+  "live_words": [
+    "live",
+    "Live-Session",
+    "in Echtzeit",
+    "persönlich vor Ort",
+    "Einzelcoaching",
+    "1:1",
+    "Live-Webinar"
+  ],
+  "allowed_acronyms": [
+    "CV",
+    "SEO",
+    "FAQ",
+    "KI",
+    "Tarif"
+  ],
+  "stopwords": [
+    "der",
+    "die",
+    "das",
+    "den",
+    "dem",
+    "ein",
+    "eine",
+    "und",
+    "für",
+    "mit",
+    "ist",
+    "im",
+    "in",
+    "auf",
+    "von",
+    "zu",
+    "bei",
+    "als",
+    "auch",
+    "nicht",
+    "wie",
+    "wo",
+    "sind",
+    "werden",
+    "wir",
+    "ihre",
+    "unser",
+    "mehr",
+    "hier",
+    "haben",
+    "sein",
+    "diese",
+    "dieser",
+    "nach"
+  ],
+  "stock_phrases": [
+    "in einer sich ständig verändernden Welt",
+    "suchen Sie nicht weiter",
+    "ein muss für jeden",
+    "starten Sie Ihre Karriere neu",
+    "ein dynamisches und inspirierendes Umfeld",
+    "es ist wichtig zu beachten, dass",
+    "ob Einsteiger oder Profi",
+    "tauchen Sie ein in",
+    "heben Sie Ihre Karriere auf das nächste Level"
+  ],
+  "hedge_terms": [
+    "etwa",
+    "circa",
+    "mindestens",
+    "bis zu",
+    "bis",
+    "ab",
+    "mehr als",
+    "maximal",
+    "zwischen",
+    "Teilzeit"
+  ],
+  "formality_examples": {
+    "informal": "Bewirb dich bis 31. Januar: öffne das Formular und gib die Referenz an.",
+    "formal": "Bitte senden Sie Ihre Bewerbung bis zum 31. Januar über das entsprechende Formular."
+  }
+}
