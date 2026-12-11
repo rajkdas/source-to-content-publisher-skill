@@ -1,6 +1,6 @@
 # Source-to-Content Publisher
 
-One source in, four reviewable deliverables out:
+One source in, four reviewable deliverables out for you:
 
 1. A localized, SEO- and AI-discovery-ready **blog post** with metadata.
 2. **Structured data** matching `schema_mode` (Google JobPosting or Article JSON-LD).
